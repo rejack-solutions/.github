@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rejack-solutions.png" alt="REJACK Solutions: o símbolo de três anéis entrelaçados e o nome da empresa" width="640">
+  <img src="assets/rejack-solutions.png" alt="REJACK Solutions: o símbolo de três anéis entrelaçados e o nome da empresa" width="100%">
 </p>
 
 <p align="center">
