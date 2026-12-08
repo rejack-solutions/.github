@@ -1,11 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/rejack-escuro.png">
-    <img src="assets/rejack-claro.png" alt="Símbolo da REJACK Solutions: três anéis entrelaçados" width="128">
-  </picture>
+  <img src="assets/rejack-solutions.png" alt="REJACK Solutions: o símbolo de três anéis entrelaçados e o nome da empresa" width="640">
 </p>
-
-<h1 align="center">REJACK Solutions</h1>
 
 <p align="center">
   <strong>Produtos de reserva que mostram o lugar exato, em tempo real.</strong><br>
