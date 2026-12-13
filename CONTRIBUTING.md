@@ -1,6 +1,8 @@
 # Como trabalhamos na REJACK Solutions
 
-Este guia vale para **todos os repositórios** da organização: `mesa-livre-frontend`, `mesa-livre-backend`, `reservaki-frontend`, `reservaki-backend` e este `.github`. As regras de cada produto (comandos, testes, definição de pronto) ficam no `AGENTS.md` e no `README.md` do repositório.
+Este guia vale para **todos os repositórios** da organização: `mesa-livre-frontend`, `mesa-livre-backend`, `reservaki-frontend`, `reservaki-backend`, `contexto` e este `.github`. As regras de cada produto (comandos, testes, definição de pronto) ficam no `AGENTS.md` e no `README.md` do repositório.
+
+O contexto da empresa (quem somos, os produtos, o fluxo completo, a infraestrutura e as decisões) fica no repositório [`contexto`](https://github.com/rejack-solutions/contexto), que é privado. Regra ou decisão nova da empresa é registrada lá; o padrão de branches abaixo é a decisão E0003.
 
 ## Branches
 
