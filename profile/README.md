@@ -67,7 +67,7 @@ A REJACK Solutions é uma startup de Porto Alegre que cria plataformas de reserv
 | Dados | PostgreSQL no Supabase |
 | Publicação | Render (API) e Vercel (versão web e versão para celular), pelo GitHub Actions |
 
-**Fluxo de trabalho:** cada pessoa trabalha na sua branch `dev-<nome>`, abre PR para `dev` (integração) e a `dev` vai para a `main` (produção) num PR de release. App e API sobem juntos, com a mesma versão (SemVer).
+**Fluxo de trabalho:** só existem as branches `main` (produção), `dev` (integração) e uma por sócio (`dev-jadson`, `dev-redivo` e `dev-fleck`). Cada um trabalha na sua, abre PR para a `dev`, e a `dev` vai para a `main` num PR de release. O guia completo está no [`CONTRIBUTING.md`](https://github.com/rejack-solutions/.github/blob/main/CONTRIBUTING.md). App e API sobem juntos, com a mesma versão (SemVer).
 
 ## Repositórios
 
